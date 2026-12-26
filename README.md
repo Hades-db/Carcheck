@@ -1,49 +1,17 @@
-<p align="center">
-  <img src="banner.png" alt="Carcheck Banner" width="100%">
-</p>
+<p align="center"><img src="banner.svg" alt="Carcheck: checks a car by its plate or VIN, in development. A cat with glowing eyes sits on the roof of a car." width="100%"></p>
 
-<div align="center">
+# Carcheck
 
-# 🚗 CarCheck (OSINT Analytics Engine)
+A Telegram bot for checking a car before you buy it. Send a license plate or a VIN code and get a report on the car.
 
-</div>
+> [!NOTE]
+> The project is in development. The code is not published yet, so there is nothing to install here for now.
 
-An advanced, high-performance asynchronous Telegram bot engineered for vehicle history aggregation and automated OSINT data tracking via license plates and 17-digit VIN codes. Built from the ground up using **Aiogram** and **SQLAlchemy 2.0**, this platform implements the *Strategy Pattern* to achieve a completely decoupled, multi-country scaling infrastructure.
+## 🗺️ What is planned
 
-<div align="center">
+* **Search by plate.** Kyrgyzstan comes first, both the new format (`01KG111AAA`) and the old one (`B5555BA`).
+* **Search by VIN**, the 17-character code of the car.
+* **One clear report** instead of searching through several sites.
+* **More countries.** Each country is a separate module, so a new one can be added without changing the rest of the bot.
 
-## 🚀 Key Architectural Features & Capabilities
-
-</div>
-
-* **Scalable Multi-Country Provider Strategy:** Built following the Open-Closed Principle (SOLID). The current operational core includes a fully functioning **KG (Kyrgyzstan) Provider** handling modern formats (`01KG111AAA`) and legacy layouts (`B5555BA`). New regional strategies can be implemented independently in clicks without affecting core handlers.
-* **Pure Asynchronous Data Pipeline:** Powered entirely by non-blocking operations via `asyncio`. The integration of **SQLAlchemy 2.0** and **aiosqlite** delivers lightning-fast, concurrent user telemetry registration without thread-blocking issues.
-* **Unified Vehicle Report Framework:** Incorporates structured mock data modules and background parsers designed to demonstrate enterprise API contract structures and complex JSON-payload normalization during technical evaluations.
-* **Production-Grade Code Discipline:** Adheres strictly to PEP 8 standards, modular folder structuring, centralized configuration mapping, and clean environment variable encapsulation (`python-dotenv`).
-
-<div align="center">
-
-## 📦 Local Deployment & Verification
-
-</div>
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/Hades-db/Carcheck
-   ```
-2. Enter the workspace directory:
-   ```bash
-   cd Carcheck
-   ```
-3. Deploy the asynchronous software environment:
-   ```bash
-   pip install -r requirements.txt
-   ```
-4. Initialize configuration settings in a root `.env` file:
-   ```env
-   TOKEN=YOUR_TELEGRAM_BOT_TOKEN
-   ```
-5. Fire up the core application engine:
-   ```bash
-   python main.py
-   ```
+**Planned stack:** Python, aiogram 3, SQLAlchemy and SQLite. **License:** [MPL-2.0](LICENSE).
