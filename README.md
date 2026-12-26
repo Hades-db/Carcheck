@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Carcheck: checks a car by its plate or VIN, in development. A cat with glowing eyes sits on the roof of a car." width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Carcheck: checks a car by its plate or VIN before you buy it. A scanner beam turns a drawing of a car and its license plate into the real ones, a cat sits on the roof." width="100%"></p>
 
 # Carcheck
 
